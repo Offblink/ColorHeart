@@ -1,0 +1,12 @@
+{
+  "name": "colorheart",
+  "version": "1.0.0",
+  "description": "颜心 - 为你的心情上颜色",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
